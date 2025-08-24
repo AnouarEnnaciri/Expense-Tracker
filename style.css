@@ -1,0 +1,106 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Main App Container */
+.app {
+  width: 440px;
+  background: #1b1b1f;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 0 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* Form */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+form input,
+form select,
+form button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #2f3340;
+  background: #101218;
+  color: #e6e6e6;
+}
+
+form button {
+  background: #2a2a2e;
+  cursor: pointer;
+}
+
+form button:hover {
+  filter: brightness(1.1);
+}
+
+#desc {
+  grid-column: 1 / -1;
+}
+
+/* Summary */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0 6px;
+}
+
+.right {
+  text-align: right;
+}
+
+/* Expense List */
+ul {
+  list-style: none;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 1fr 90px 100px 28px;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #2f3340;
+}
+
+.amount {
+  text-align: right;
+}
+
+/* Delete Button */
+.delete {
+  background: #4a1f1f;
+  border: 1px solid #6b2a2a;
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.delete:hover {
+  filter: brightness(1.1);
+}
